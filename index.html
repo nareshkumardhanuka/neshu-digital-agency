@@ -1,106 +1,303 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Neshu Digital Agency | AI Agents, Logo & Website Design</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
-    header { background: #1e293b; padding: 18px 20px; border-bottom: 1px solid #334155; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .brand { font-size: 1.4rem; font-weight: 800; color: #38bdf8; letter-spacing: 0.5px; }
-    .nav-btn { background: #22c55e; color: #052e16; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
-    .hero { text-align: center; padding: 50px 20px; max-width: 850px; margin: auto; }
-    .hero h1 { font-size: 2rem; color: #ffffff; margin-bottom: 14px; }
-    .hero p { color: #cbd5e1; font-size: 1.05rem; margin-bottom: 24px; }
-    .cta-group { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-    .btn-primary { background: #38bdf8; color: #0f172a; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 700; }
-    .btn-secondary { background: #1e293b; color: #f8fafc; border: 1px solid #475569; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; }
-    section { padding: 40px 20px; max-width: 1050px; margin: auto; }
-    h2 { text-align: center; font-size: 1.6rem; color: #38bdf8; margin-bottom: 26px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; }
-    .card h3 { color: #f8fafc; margin-bottom: 8px; font-size: 1.15rem; }
-    .card p { color: #94a3b8; font-size: 0.95rem; margin-bottom: 14px; }
-    .tag { display: inline-block; background: #0f172a; color: #38bdf8; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; }
-    .policy-box { background: #1e293b; border-radius: 10px; padding: 18px; margin-top: 15px; border: 1px solid #334155; font-size: 0.9rem; color: #cbd5e1; }
-    .policy-box h4 { color: #38bdf8; margin-bottom: 6px; }
-    footer { background: #020617; text-align: center; padding: 28px 20px; border-top: 1px solid #1e293b; color: #94a3b8; font-size: 0.9rem; margin-top: 40px; }
-    footer a { color: #38bdf8; text-decoration: none; margin: 0 8px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nesho Digital Agency</title>
+
+    <!-- Google Fonts (optional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Simple CSS – Flexbox + Grid – No external framework needed -->
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0;}
+        body{font-family:'Roboto',sans-serif;line-height:1.6;color:#333;background:#f9f9f9;}
+        a{color:#0066ff;text-decoration:none;}
+        a:hover{text-decoration:underline;}
+
+        /* ==== Header ==== */
+        header{
+            background:#0d47a1;
+            color:#fff;
+            padding:1rem 1.5rem;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+        }
+        header h1{font-size:1.4rem;margin:0;}
+        .whatsapp-btn{
+            background:#25d366;
+            color:#fff;
+            padding:.5rem 1rem;
+            border-radius:4px;
+            font-weight:500;
+            display:inline-flex;
+            align-items:center;
+            gap:.4rem;
+        }
+        .whatsapp-btn img{width:20px;height:20px;}
+
+        /* ==== Hero ==== */
+        .hero{
+            background:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color:#fff;
+            text-align:center;
+            padding:4rem 1rem;
+        }
+        .hero h2{font-size:2rem;margin-bottom:.5rem;}
+        .hero p{font-size:1.2rem;}
+
+        /* ==== Section titles ==== */
+        .section-title{
+            text-align:center;
+            margin:2rem 0 1rem;
+            font-size:1.6rem;
+            color:#0d47a1;
+        }
+
+        /* ==== Cards container ==== */
+        .cards{
+            display:grid;
+            gap:1.5rem;
+            padding:0 1rem;
+        }
+        @media(min-width:600px){
+            .cards{grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));}
+        }
+        .card{
+            background:#fff;
+            border-radius:8px;
+            box-shadow:0 2px 6px rgba(0,0,0,0.1);
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+        }
+        .card img{
+            width:100%;
+            height:150px;
+            object-fit:cover;
+        }
+        .card-body{
+            padding:1rem;
+            flex:1;
+            display:flex;
+            flex-direction:column;
+        }
+        .card-body h3{
+            margin-bottom:.5rem;
+            color:#0d47a1;
+            font-size:1.2rem;
+        }
+        .card-body p{
+            flex:1;
+            margin-bottom:.8rem;
+        }
+        .card-body .price{
+            font-weight:700;
+            color:#e53935;
+        }
+
+        /* ==== Links list ==== */
+        .links{
+            list-style:none;
+            display:flex;
+            flex-direction:column;
+            gap:.5rem;
+            padding:0 1rem;
+        }
+        .links a{
+            background:#e3f2fd;
+            padding:.6rem .9rem;
+            border-radius:4px;
+            display:block;
+            color:#0d47a1;
+        }
+
+        /* ==== Footer ==== */
+        footer{
+            background:#212121;
+            color:#ddd;
+            padding:2rem 1rem;
+            font-size:.9rem;
+        }
+        footer .container{
+            max-width:960px;
+            margin:auto;
+        }
+        footer a{color:#90caf9;}
+        .policy{
+            margin-top:1rem;
+            display:flex;
+            flex-wrap:wrap;
+            gap:.8rem;
+        }
+        .policy a{
+            color:#90caf9;
+            font-size:.85rem;
+        }
+    </style>
 </head>
 <body>
 
-  <header>
-    <div class="brand">Neshu Digital Agency</div>
-    <a href="https://wa.me" class="nav-btn">WhatsApp पर बात करें</a>
-  </header>
+<!-- ==================== Header ==================== -->
+<header>
+    <h1>Nesho Digital Agency</h1>
+    <a class="whatsapp-btn" href="https://wa.me/917073947693" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+        +91 70739 47693
+    </a>
+</header>
 
-  <div class="hero">
-    <h1>प्रीमियम वेबसाइट, लोगो डिज़ाइन और 7 AI एजेंट्स समाधान</h1>
-    <p>Neshu Enterprises (Jaipur) की ओर से आपके व्यवसाय के लिए तेज़, आधुनिक वेबसाइट, ब्रांड लोगो और ऑटोमेटेड AI एजेंट सेवाएँ।</p>
-    <div class="cta-group">
-      <a href="#agents" class="btn-primary">हमारे 7 AI एजेंट्स देखें</a>
-      <a href="#services" class="btn-secondary">सेवाएँ और प्राइसिंग</a>
-    </div>
-  </div>
+<!-- ==================== Hero ==================== -->
+<section class="hero">
+    <h2>प्रीमियम वेबसाइट, लोगो डिज़ाइन और 9 AI एजेंट्स समाधान</h2>
+    <p>— Neshu Enterprises (Jaipur) की तरफ से</p>
+</section>
 
-  <section id="services">
-    <h2>हमारी मुख्य डिजिटल सेवाएँ</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>प्रीमियम वेबसाइट डिज़ाइन</h3>
-        <p>मोबाइल-फ्रेंडली, तेज़ लोड होने वाली बिज़नेस व ई-कॉमर्स वेबसाइट।</p>
-        <span class="tag">शुरुआती शुल्क: ₹2,999 से</span>
-      </div>
-      <div class="card">
-        <h3>ब्रांड लोगो और विज़ुअल पहचान</h3>
-        <p>आपके ब्रांड के लिए आकर्षक और प्रोफेशनल लोगो डिज़ाइन।</p>
-        <span class="tag">शुरुआती शुल्क: ₹999 से</span>
-      </div>
-      <div class="card">
-        <h3>कस्टम AI एजेंट सेटअप</h3>
-        <p>कस्टमर सपोर्ट, सेल्स और ऑटोमेशन के लिए AI एजेंट समाधान।</p>
-        <span class="tag">मासिक प्लान: ₹1,999/माह से</span>
-      </div>
+<!-- ==================== मुख्य सेवाएँ ==================== -->
+<h2 class="section-title">हमारी मुख्य डिजिटल सेवाएँ</h2>
+<div class="cards">
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="वेबसाइट डिज़ाइन">
+        <div class="card-body">
+            <h3>प्रीमियम वेबसाइट डिज़ाइन</h3>
+            <p>कस्टम, तेज़, SEO‑फ़्रेंडली और मोबाइल‑रेस्पॉन्सिव साइट।</p>
+            <p class="price">शुरुआती शुल्क: ₹2,999 से</p>
+        </div>
     </div>
-  </section>
 
-  <section id="agents">
-    <h2>Neshu Agency के 7 स्पेशल AI एजेंट्स</h2>
-    <div class="grid">
-      <div class="card"><h3>1. रिसेप्शनिस्ट और सपोर्ट एजेंट</h3><p>ग्राहकों के सवालों का 24x7 हिंदी और इंग्लिश में तुरंत जवाब।</p><span class="tag">सक्रिय (Active)</span></div>
-      <div class="card"><h3>2. वेबसाइट प्लानर और कोडर एजेंट</h3><p>बिज़नेस ज़रूरत के अनुसार वेबसाइट संरचना और कोड निर्माण।</p><span class="tag">सक्रिय (Active)</span></div>
-      <div class="card"><h3>3. ब्रांडिंग और लोगो आइडिया एजेंट</h3><p>नए ब्रांड के लिए नाम, टैगलाइन और लोगो कॉन्सेप्ट तैयार करना।</p><span class="tag">सक्रिय (Active)</span></div>
-      <div class="card"><h3>4. कंटेंट और कॉपीराइटिंग एजेंट</h3><p>वेबसाइट, सोशल मीडिया और विज्ञापन के लिए प्रभावशाली लेखन।</p><span class="tag">सक्रिय (Active)</span></div>
-      <div class="card"><h3>5. SEO और ग्रोथ एजेंट</h3><p>Google सर्च में रैंकिंग सुधारने और कीवर्ड रणनीति के लिए।</p><span class="tag">सक्रिय (Active)</span></div>
-      <div class="card"><h3>6. सेल्स और प्रपोज़ल एजेंट</h3><p>क्लाइंट प्रोजेक्ट के लिए सटीक कोटेशन और बिज़नेस प्रपोज़ल।</p><span class="tag">सक्रिय (Active)</span></div>
-      <div class="card"><h3>7. बिज़नेस ऑटोमेशन एजेंट</h3><p>दैनिक कार्यों और ग्राहक लीड्स को व्यवस्थित करने वाला सहायक।</p><span class="tag">सक्रिय (Active)</span></div>
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=800&q=80" alt="लोगो डिज़ाइन">
+        <div class="card-body">
+            <h3>ब्रांड लोगो और विज़ुअल पहचान</h3>
+            <p>आपके ब्रांड को पहचान दिलाने वाले प्रोफेशनल लोगो पैकेज।</p>
+            <p class="price">पैकेज: ₹11,000 से</p>
+        </div>
     </div>
-  </section>
 
-  <section id="policies">
-    <h2>संपर्क और नीतियाँ (Policies)</h2>
-    <div class="policy-box">
-      <h4>Contact Us (संपर्क विवरण)</h4>
-      <p>संचालक: Neshu Enterprises, जयपुर (राजस्थान), भारत | ईमेल: support@neshu.in | WhatsApp: +91 70739 47693</p>
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1581091870627-0c5f2d5c5c0c?auto=format&fit=crop&w=800&q=80" alt="AI एजेंट">
+        <div class="card-body">
+            <h3>कस्टम AI एजेंट सेटअप</h3>
+            <p>आपके बिज़नेस के लिए 9 विशेष AI एजेंट – हर महीने एक नया समाधान।</p>
+            <p class="price">मासिक प्लान: ₹1,999/माह से</p>
+        </div>
     </div>
-    <div class="policy-box">
-      <h4>Privacy Policy & Terms</h4>
-      <p>हम ग्राहकों की जानकारी को पूरी तरह गोपनीय रखते हैं। सभी डिजिटल सेवाएँ और AI सब्सक्रिप्शन तय शर्तों व डिलीवरी समय-सीमा के अनुसार प्रदान किए जाते हैं।</p>
-    </div>
-    <div class="policy-box">
-      <h4>Refund & Cancellation Policy</h4>
-      <p>डिजिटल सेवा या प्रोजेक्ट शुरू होने से पहले रद्दीकरण पर 100% रिफंड 5-7 कार्यदिवसों में मूल भुगतान माध्यम (Razorpay / Cashfree) पर वापस कर दिया जाता है।</p>
-    </div>
-  </section>
+</div>
 
-  <footer>
-    <p>© 2026 Neshu Digital Agency (Neshu Enterprises). सर्वाधिकार सुरक्षित।</p>
-    <p style="margin-top:8px;">
-      <a href="#services">सेवाएँ</a> • <a href="#agents">7 AI एजेंट्स</a> • <a href="#policies">Privacy, Terms & Refund</a>
-    </p>
-  </footer>
+<!-- ==================== AI टीम ==================== -->
+<h2 class="section-title">हमारी AI टीम – 9 स्पेशल एजेंट्स</h2>
+<div class="cards">
+    <!-- 1. नैना -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=800&q=80" alt="Naina">
+        <div class="card-body">
+            <h3>नैना (Naina)</h3>
+            <p>#receptionist-naina – ग्राहकों का स्वागत, शुरुआती सवालों के जवाब और सही विभाग तक बात पहुँचाना।</p>
+        </div>
+    </div>
+
+    <!-- 2. विशाल -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1584697964154-0c4c4c5f7c5e?auto=format&fit=crop&w=800&q=80" alt="Vishal">
+        <div class="card-body">
+            <h3>विशाल (Vishal)</h3>
+            <p>#manager-vishal – एजेंसी मैनेजर, प्रोजेक्ट प्लानिंग और टाइमलाइन संभालना।</p>
+        </div>
+    </div>
+
+    <!-- 3. काव्या -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=80" alt="Kavya">
+        <div class="card-body">
+            <h3>काव्या (Kavya)</h3>
+            <p>#content-kavya – कंटेंट स्पेशलिस्ट, वेबसाइट, सोशल मीडिया और विज्ञापन के लिए लेखन।</p>
+        </div>
+    </div>
+
+    <!-- 4. आरव -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Aarav">
+        <div class="card-body">
+            <h3>आरव (Aarav)</h3>
+            <p>#research-aarav – रिसर्च स्पेशलिस्ट, मार्केट इंटेलिजेंस और प्रोजेक्ट अवसर खोज।</p>
+        </div>
+    </div>
+
+    <!-- 5. रिया -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1524503033411-c9566986fc8f?auto=format&fit=crop&w=800&q=80" alt="Riya">
+        <div class="card-body">
+            <h3>रिया (Riya)</h3>
+            <p>#sales-riya – सेल्स स्पेशलिस्ट, प्रपोज़ल, बजट बातचीत और डील फाइनल करना।</p>
+        </div>
+    </div>
+
+    <!-- 6. मीरा -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Meera">
+        <div class="card-body">
+            <h3>मीरा (Meera)</h3>
+            <p>#workflow-meera – वर्कफ़्लो स्पेशलिस्ट, प्रोजेक्ट चरण तय करना और काम को सुचारु बनाना।</p>
+        </div>
+    </div>
+
+    <!-- 7. समीक्षा -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80" alt="Samiksha">
+        <div class="card-body">
+            <h3>समीक्षा (Samiksha)</h3>
+            <p>#quality-samiksha – क्वालिटी चेक, डिलीवरी से पहले डिज़ाइन/कंटेंट की जाँच।</p>
+        </div>
+    </div>
+
+    <!-- 8. देव -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Dev">
+        <div class="card-body">
+            <h3>देव (Dev)</h3>
+            <p>#tech-dev – टेक सपोर्ट इंजीनियर, वेबसाइट सेटिंग्स, डोमेन चेक और तकनीकी समस्याओं का समाधान।</p>
+        </div>
+    </div>
+
+    <!-- 9. कबीर -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Kabir">
+        <div class="card-body">
+            <h3>कबीर (Kabir)</h3>
+            <p>Senior Coding Agent (Hugging Face AI Builder) – पूरी वेबसाइट का कोड, Cloudflare Workers और AI ऑटोमेशन बनाना।</p>
+        </div>
+    </div>
+</div>
+
+<!-- ==================== अन्य सेवाएँ ==================== -->
+<h2 class="section-title">Neshu की अन्य सेवाएँ</h2>
+<ul class="links">
+    <li><a href="https://neshu.in" target="_blank">Neshu.in</a></li>
+    <li><a href="https://neshu.in" target="_blank">Neshu AI</a></li>
+    <li><a href="https://neshu.in" target="_blank">Neshu AI Directory</a></li>
+    <li><a href="https://neshu.in" target="_blank">Neshu Logo Design</a></li>
+</ul>
+
+<!-- ==================== Footer ==================== -->
+<footer>
+    <div class="container">
+        <p>📍 119, बर्मीज़ कॉलोनी, जयपुर, राजस्थान 302004, भारत</p>
+        <p>✉️ Email: <a href="mailto:support@neshu.in">support@neshu.in</a></p>
+        <p>📞 Phone/WhatsApp: <a href="https://wa.me/917073947693" target="_blank">+91 70739 47693</a></p>
+
+        <div class="policy">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Refund & Cancellation Policy</a>
+        </div>
+        <p style="margin-top:1rem;font-size:.8rem;">© 2024 Neshu Digital Agency – All Rights Reserved.</p>
+    </div>
+</footer>
 
 </body>
 </html>
